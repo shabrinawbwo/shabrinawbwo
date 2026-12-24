@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hello, I am Shabrina Wibowo
 
-<!--
-**shabrinawbwo/shabrinawbwo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am developing a data analytics portfolio through RDAMP, with a focus on workforce, retail and store-performance analysis, and on presenting data clearly (I am also interested in graphic design).
+I use MySQL, Tableau and Excel to turn data into clear business recommendations.
 
-Here are some ideas to get you started:
+## Selected projects
+- [Workforce and absenteeism review](https://github.com/shabrinawbwo/mega-supermart-workforce-analysis): data quality, exploratory analysis and workforce reporting.
+- [Retail sales and staffing efficiency](https://github.com/shabrinawbwo/mega-supermart-sales-staffing): SQL, business metrics and dashboard communication.
+- [2024 and 2025 store performance](https://github.com/shabrinawbwo/mega-supermart-store-performance): historical comparison, correlation and my contribution to a four-person RDAMP team.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+These are educational case studies using supplied simulation data.
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/shabrina-wibowo-38b67b21b)
